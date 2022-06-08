@@ -20,3 +20,5 @@
 ## Laravel Snippets by Winnie Lin
 
 ## laravel-goto-components by naoray
+
+## Database Client by Weijan Chen
